@@ -1,0 +1,164 @@
+﻿<Window x:Class="komand_wpf_client_devyat.Window_service_your_info"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:komand_wpf_client_devyat"
+        mc:Ignorable="d"
+        Icon="/icon.ico"
+        Title="Window_service_your_info" Height="800" Width="1000">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="12" Grid.RowSpan="22" Background="#FFD8D8D8" BorderBrush="Black" BorderThickness="6">
+            
+            
+        
+
+        <Grid Grid.Row="0" Grid.Column="0" Grid.RowSpan="1" Grid.ColumnSpan="1">
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+
+            </Grid.ColumnDefinitions>
+
+
+                <Border IsHitTestVisible="False" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="1" Background="#FFA769BB" BorderBrush="Black" BorderThickness="0, 2.5, 5, 2.5">
+                    <Viewbox  Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="1" Stretch="Uniform">
+                        <TextBlock x:Name="service_name" Text="" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+
+                <Border IsHitTestVisible="False" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="1" Background="#FF5ABFA1" BorderBrush="Black" BorderThickness="0, 2.5, 5, 2.5">
+                    <Viewbox  Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="1" Stretch="Uniform">
+                        <TextBlock Text="Описание услуги" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+
+                <Border IsHitTestVisible="False" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="6" Background="White" BorderBrush="Black" BorderThickness="0, 2.5, 0, 2.5"></Border>
+                <Viewbox Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="6" VerticalAlignment="Top" Stretch="Uniform">
+                    <Grid Width="340" Height="200">
+                        <TextBlock x:Name="service_desc" Text="" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"/>
+                    </Grid>
+                </Viewbox>
+
+                
+
+                <Border IsHitTestVisible="False" Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="6" Background="#FF8477B7" BorderBrush="Black" BorderThickness="0, 2.5, 5, 2.5">
+                    <Viewbox  Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="6" Stretch="Uniform">
+                        <TextBlock Text="Дата оформления услуги" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="6" Background="White" BorderBrush="Black" BorderThickness="0, 2.5, 5, 2.5">
+                    <Viewbox Grid.Row="9" Grid.Column="0" Grid.ColumnSpan="6" Grid.RowSpan="1" Stretch="Uniform">
+                        <TextBlock x:Name="service_date" Text="" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+
+
+
+
+                <Border IsHitTestVisible="False" Grid.Row="10" Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="#FFC7AD32" BorderBrush="Black" BorderThickness="0, 2.5, 2.5, 2.5">
+                    <Viewbox  Grid.Row="10" Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="1" Stretch="Uniform">
+                        <TextBlock Text="Цена услуги" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="11" Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="White" BorderBrush="Black" BorderThickness="0, 2.5, 2.5, 2.5">
+                    <Viewbox Grid.Row="11" Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="1" Stretch="Uniform">
+                        <TextBlock x:Name="service_cost" Text="" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+
+
+
+                <Border IsHitTestVisible="False" Grid.Row="10" Grid.Column="3" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="#FF7CAF5A" BorderBrush="Black" BorderThickness="2.5, 2.5, 5, 2.5">
+                    <Viewbox Stretch="Uniform">
+                        <TextBlock Text="Статус услуги" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="11" Grid.Column="3" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="White" BorderBrush="Black" BorderThickness="2.5, 2.5, 5, 2.5">
+                    <Viewbox Stretch="Uniform">
+                        <TextBlock x:Name="service_status" Text="" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="12" Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="#FF65C1AE" BorderBrush="Black" BorderThickness="0, 2.5, 2.5, 2.5">
+                    <Viewbox  Stretch="Uniform">
+                        <TextBlock Text="Кол-во вещей" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="12" Grid.Column="3" Grid.ColumnSpan="3" Grid.RowSpan="1" Background="White" BorderBrush="Black" BorderThickness="2.5, 2.5, 5, 2.5">
+                    <Viewbox Stretch="Uniform">
+                        <TextBlock x:Name="service_amount" Text="" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+            
+                <Border IsHitTestVisible="False" Grid.Row="13" Grid.Column="0" Grid.ColumnSpan="12" Grid.RowSpan="1" Background="#FF7965C1" BorderBrush="Black" BorderThickness="0, 2.5, 2.5, 2.5">
+                    <Viewbox Stretch="Uniform">
+                        <TextBlock Text="Дополнительная информация" FontWeight="Bold" HorizontalAlignment="Center"/>
+                    </Viewbox>
+                </Border>
+
+                <Border Grid.Row="14" Grid.Column="0" Grid.ColumnSpan="12" Grid.RowSpan="3" Background="White" BorderBrush="Black" BorderThickness="0, 2.5, 0, 5">
+                    <TextBox x:Name="service_user_info" TextWrapping="Wrap" FontFamily="Consolas" TextAlignment="Left" BorderBrush="White" Text ="" VerticalContentAlignment="Top"  FontSize="18"/>
+                </Border>
+
+
+
+                <Viewbox Grid.Row="0" Grid.Column="6" Grid.RowSpan="13" Grid.ColumnSpan="6" Stretch="Fill">
+                <Image x:Name="service_img" />
+            </Viewbox>
+
+
+
+                <Border IsHitTestVisible="False" Grid.Row="12" Grid.Column="6" Grid.ColumnSpan="6" Grid.RowSpan="1" Background="Transparent" BorderBrush="Black" BorderThickness="0, 0, 0, 2.5"></Border>
+
+                <Border IsHitTestVisible="False" Grid.Row="0" Grid.Column="5" Grid.ColumnSpan="1" Grid.RowSpan="13" Background="Transparent" BorderBrush="Black" BorderThickness="0, 0, 5, 0"></Border>
+
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
